@@ -1,0 +1,27 @@
+{
+  "name": "findmymovie",
+  "version": "1.0.0",
+  "description": "a movie search full stack app",
+  "keywords": [
+    "fullstack",
+    "web-app"
+  ],
+  "homepage": "https://github.com/ajbozdar/findmymovie#readme",
+  "bugs": {
+    "url": "https://github.com/ajbozdar/findmymovie/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajbozdar/findmymovie.git"
+  },
+  "license": "ISC",
+  "author": "Abdul-Jabbar Bozdar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
