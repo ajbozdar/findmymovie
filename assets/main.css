@@ -5,12 +5,13 @@
 body {
   background-color: #131720;
   font-family: sans-serif;
+  color: whitesmoke;
   
 }
 
-h3 {
+/* h3 {
   color: whitesmoke;
-}
+} */
 
 .top-nav {
   overflow: hidden;
